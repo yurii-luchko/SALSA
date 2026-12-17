@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foasalsa"
+version = "0.1.0"
+description = "FOA conversion and SALSA feature extraction"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch>=2.1",
+    "matplotlib>=3.6"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["foasalsa*"]
+
+[tool.pytest.ini_options]
+python_files = ["test.py", "test_*.py"]
